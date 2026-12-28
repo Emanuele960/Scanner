@@ -1,0 +1,27 @@
+SCANNER DOCUMENTI - app installabile (versione senza cartelle)
+
+Carica su GitHub TUTTI questi file, insieme, nella cartella principale
+del repository (sostituisci quelli vecchi):
+
+  index.html
+  manifest.webmanifest
+  sw.js
+  icon-192.png
+  icon-512.png
+  icon-maskable-512.png
+  apple-touch-icon.png
+  favicon-64.png
+
+Dal telefono: repository > Add file > Upload files > seleziona tutti gli
+8 file insieme > Commit changes.
+
+Puoi cancellare la vecchia cartella "icons" se c'è.
+
+Poi aspetta 1-2 minuti e apri in Chrome (non dentro WhatsApp o altre app):
+  https://emanuele960.github.io/Scanner/
+Menu ⋮ > "Installa app".
+
+Per controllare che i file ci siano, apri questi indirizzi in Chrome:
+  https://emanuele960.github.io/Scanner/manifest.webmanifest
+  https://emanuele960.github.io/Scanner/icon-192.png
+Se uno dei due dà "404", quel file manca.
