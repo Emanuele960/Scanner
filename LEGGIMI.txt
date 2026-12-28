@@ -1,0 +1,47 @@
+SCANNER DOCUMENTI - app installabile
+
+Per installarla, l'app deve essere online su un indirizzo https.
+Due modi, scegline uno.
+
+------------------------------------------------------------
+MODO 1 - Firebase Hosting (stesso progetto "cartonatrice")
+------------------------------------------------------------
+Serve un computer con Node.js installato.
+
+1. Estrai questa cartella sul computer.
+2. Apri il terminale dentro la cartella "scanner-app".
+3. Installa lo strumento di Firebase (solo la prima volta):
+     npm install -g firebase-tools
+4. Accedi con il tuo account Google:
+     firebase login
+5. Pubblica:
+     firebase deploy --only hosting
+
+Alla fine compare l'indirizzo dell'app, di solito:
+     https://cartonatrice.web.app
+
+Per aggiornarla in futuro basta ripetere il punto 5.
+
+------------------------------------------------------------
+MODO 2 - Netlify Drop (senza installare niente)
+------------------------------------------------------------
+1. Dal computer apri https://app.netlify.com/drop
+2. Trascina dentro la cartella "scanner-app".
+3. Ti dà subito un indirizzo https.
+
+Attenzione: con questo modo l'indirizzo è di Netlify. Per il caricamento
+su Firebase aggiungi quel dominio in Firebase:
+Authentication > Impostazioni > Domini autorizzati.
+
+------------------------------------------------------------
+INSTALLARE L'APP SUL TELEFONO
+------------------------------------------------------------
+Android (Chrome):
+  apri l'indirizzo, tocca "Installa app" nella pagina
+  oppure menu ⋮ > "Installa app" / "Aggiungi a schermata Home".
+
+iPhone (Safari):
+  apri l'indirizzo, tocca Condividi > "Aggiungi alla schermata Home".
+
+Dopo l'installazione l'app ha la sua icona, si apre a schermo intero
+e funziona anche senza connessione (tranne il caricamento su Firebase).
